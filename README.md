@@ -26,5 +26,6 @@ Open `index.html` in a browser.
 
 ## Author
 
-Ayush Sharma
+**Ayush Sharma**
+
 Artificial Intelligence & Machine Learning 
