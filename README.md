@@ -23,3 +23,8 @@ Open `index.html` in a browser.
 - This is a prototype UI with a handcrafted local dataset.
 - Official links and scheme rules should be re-verified before production deployment.
 - Voice input depends on browser support for the Web Speech API and microphone permissions.
+
+## Author
+
+Ayush Sharma
+Artificial Intelligence & Machine Learning 
